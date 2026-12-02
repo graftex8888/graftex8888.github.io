@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="むう｜お金を増やす生活設計 — note・SNSへのリンク集">
+<link rel="icon" href="data:,">
+<title>むう｜お金を増やす生活設計 — リンク集</title>
+<style>
+:root{
+--bg:#eef3fb;
+--bg-soft:#e3ecfa;
+--surface:#ffffff;
+--surface-2:#f4f7fd;
+--ink:#17233b;
+--ink-2:#4a5a78;
+--ink-3:#7c8aa5;
+--line:#d9e2f0;
+--blue:#1d5fd6;
+--blue-deep:#1647a6;
+--blue-ink:#ffffff;
+--blue-tint:#e8f0fe;
+--accent:#f5b301;
+--radius:18px;
+--shadow:0 10px 30px rgba(23,50,110,.10), 0 2px 8px rgba(23,50,110,.06);
+--shadow-sm:0 2px 10px rgba(23,50,110,.07);
+}
+@media (prefers-color-scheme: dark){
+:root{
+--bg:#0c1424;
+--bg-soft:#101c33;
+--surface:#16233c;
+--surface-2:#1b2c4b;
+--ink:#eef3fb;
+--ink-2:#b9c6dc;
+--ink-3:#8494b0;
+--line:#263757;
+--blue:#4d8bf5;
+--blue-deep:#2f6fe0;
+--blue-ink:#ffffff;
+--blue-tint:#1d335f;
+--accent:#f5b301;
+--shadow:0 10px 30px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.25);
+--shadow-sm:0 2px 10px rgba(0,0,0,.25);
+}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+margin:0;
+font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,-apple-system,"Segoe UI",sans-serif;
+background:
+radial-gradient(900px 420px at 50% -120px, var(--bg-soft) 0%, transparent 70%),
+var(--bg);
+color:var(--ink);
+line-height:1.7;
+min-height:100dvh;
+}
+a{color:inherit}
+.wrap{
+max-width:560px;
+margin:0 auto;
+padding:28px 18px 40px;
+}
+
+/* ---------- Profile ---------- */
+.profile{text-align:center; padding:10px 4px 4px}
+.avatar{
+width:104px;height:104px;margin:0 auto 16px;
+border-radius:50%;
+border:4px solid var(--surface);
+box-shadow:0 8px 24px rgba(29,95,214,.35);
+position:relative;
+}
+.avatar::after{
+content:"";
+position:absolute; inset:-10px;
+border-radius:50%;
+border:1px solid var(--line);
+pointer-events:none;
+}
+.avatar img{
+display:block;
+width:100%;height:100%;
+border-radius:50%;
+object-fit:cover;
+}
+h1{
+margin:0;
+font-size:23px;
+line-height:1.4;
+font-weight:800;
+letter-spacing:.01em;
+}
+h1.sep{color:var(--ink-3); font-weight:400; margin:0 2px}
+.handle{
+margin:6px 0 0;
+color:var(--ink-2);
+font-size:13.5px;
+letter-spacing:.02em;
+}
+.bio{
+margin:16px auto 0;
+max-width:460px;
+font-size:14.5px;
+color:var(--ink-2);
+text-align:left;
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:var(--radius);
+padding:16px 18px;
+box-shadow:var(--shadow-sm);
+}
+.steps{
+display:flex; align-items:stretch; gap:0;
+margin:16px auto 0; max-width:460px;
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:var(--radius);
+box-shadow:var(--shadow-sm);
+padding:14px 8px;
+list-style:none;
+}
+.steps li{
+flex:1; min-width:0;
+text-align:center;
+padding:0 4px;
+}
+.steps .num{
+display:grid; place-items:center;
+width:26px;height:26px;margin:0 auto 7px;
+border-radius:50%;
+background:var(--blue); color:#fff;
+font-size:13px; font-weight:800; line-height:1;
+}
+.steps .step-name{
+display:block;
+font-size:15px; font-weight:800; line-height:1.3;
+}
+.steps .step-desc{
+display:block;
+margin-top:3px;
+font-size:11.5px; color:var(--ink-2); line-height:1.45;
+}
+.steps .join{
+flex:0 0 auto; align-self:center;
+color:var(--blue); font-size:24px; font-weight:800; line-height:1;
+padding:0 2px;
+}
+
+/* ---------- Section labels ---------- */
+.label{
+display:flex; align-items:center; gap:10px;
+margin:28px 2px 12px;
+font-size:12px; font-weight:800; letter-spacing:.14em;
+color:var(--ink-3);
+}
+.label::after{content:""; flex:1; height:1px; background:var(--line)}
+
+/* ---------- Featured ---------- */
+.featured{
+display:block; text-decoration:none;
+background:var(--surface);
+border:1.5px solid var(--blue);
+border-radius:20px;
+overflow:hidden;
+box-shadow:var(--shadow);
+transition:transform.15s ease, box-shadow.15s ease;
+}
+.featured:hover{transform:translateY(-2px)}
+.featured:active{transform:translateY(0)}
+.featured-top{
+background:linear-gradient(120deg,var(--blue),var(--blue-deep));
+color:#fff;
+padding:12px 18px;
+display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.featured-top.kicker{font-size:12px; font-weight:800; letter-spacing:.12em}
+.price{
+background:#fff; color:var(--blue-deep);
+font-weight:800; font-size:14px;
+padding:3px 12px; border-radius:999px; white-space:nowrap;
+}
+.featured-body{padding:16px 18px 18px}
+.featured-body h2{
+margin:0; font-size:17px; line-height:1.55; font-weight:800;
+}
+.featured-body p{
+margin:8px 0 0; font-size:13.5px; color:var(--ink-2); line-height:1.65;
+}
+.featured-cta{
+margin-top:14px;
+display:flex; align-items:center; gap:6px;
+font-size:13.5px; font-weight:800; color:var(--blue);
+}
+@media (prefers-color-scheme: dark){.featured-cta{color:#8ab4ff}}
+
+/* ---------- Links ---------- */
+.links{display:flex; flex-direction:column; gap:12px}
+.link-btn{
+display:flex; align-items:center; gap:14px;
+min-height:64px;
+padding:12px 16px;
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:var(--radius);
+text-decoration:none;
+box-shadow:var(--shadow-sm);
+transition:transform.15s ease, border-color.15s ease;
+}
+.link-btn:hover{transform:translateY(-2px); border-color:var(--blue)}
+.link-btn:active{transform:translateY(0)}
+.icon{
+flex:0 0 auto;
+width:44px;height:44px;border-radius:12px;
+display:grid;place-items:center;
+background:var(--surface-2);
+border:1px solid var(--line);
+color:var(--ink);
+}
+.icon svg{width:24px;height:24px; display:block}
+.icon.note{background:#0f0f0f; border-color:#0f0f0f; color:#fff}
+@media (prefers-color-scheme: dark){.icon.note{background:#fff; border-color:#fff; color:#0f0f0f}}
+.icon.threads{background:#000; border-color:#000; color:#fff}
+.icon.facebook{background:#1877f2; border-color:#1877f2; color:#fff}
+.icon.x{background:#000; border-color:#000; color:#fff}
+.icon.instagram{background:linear-gradient(45deg,#f9ce34,#ee2a7b 55%,#6228d7); border:none; color:#fff}
+.link-text{flex:1; min-width:0}
+.link-head{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+.link-head strong{font-size:16px; font-weight:800; line-height:1.35}
+.acct{font-size:12px; color:var(--ink-3); letter-spacing:.01em; line-height:1.35}
+.desc{display:block; font-size:12.5px; color:var(--ink-2); line-height:1.5; margin-top:2px}
+.chevron{flex:0 0 auto; color:var(--ink-3); font-size:20px; line-height:1}
+
+footer{
+margin-top:36px; text-align:center;
+font-size:12px; color:var(--ink-3); line-height:1.8;
+}
+footer.name{font-weight:700; color:var(--ink-2)}
+
+@media (min-width:640px){
+.wrap{padding-top:44px}
+h1{font-size:26px}
+.bio{font-size:15px}
+}
+@media (prefers-reduced-motion: reduce){
+.link-btn,.featured{transition:none}
+.link-btn:hover,.featured:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<!-- プロフィール -->
+<section class="profile" aria-label="プロフィール">
+<div class="avatar"><img src="data:image/jpeg;base64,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" alt="むうのプロフィールアイコン（黒柴）" width="104" height="104"></div>
+<h1>むう<span class="sep">｜</span>お金を増やす生活設計</h1>
+<p class="handle">@graftex8888</p>
+<p class="bio">会社員をしながら資産づくりをしています。節約で土台を作り、積立投資は8年以上継続中。副業は挑戦の過程を発信します。我慢や気合いに頼らない、仕組みでお金が貯まる方法をお伝えします。</p>
+<ol class="steps" aria-label="発信の柱（3つのステップ）">
+<li>
+<span class="num" aria-hidden="true">1</span>
+<span class="step-name">節約</span>
+<span class="step-desc">お金を守る</span>
+</li>
+<li class="join" aria-hidden="true">→</li>
+<li>
+<span class="num" aria-hidden="true">2</span>
+<span class="step-name">副業</span>
+<span class="step-desc">お金を増やす</span>
+</li>
+<li class="join" aria-hidden="true">→</li>
+<li>
+<span class="num" aria-hidden="true">3</span>
+<span class="step-name">投資</span>
+<span class="step-desc">お金を育てる</span>
+</li>
+</ol>
+</section>
+
+<!-- リンク一覧 -->
+<p class="label">フォロー・記事はこちら</p>
+<nav class="links" aria-label="リンク一覧">
+<a class="link-btn" href="https://note.com/graftex8888" target="_blank" rel="noopener">
+<span class="icon note" aria-hidden="true">
+<span style="font-size:22px;font-weight:800;line-height:1">n</span>
+</span>
+<span class="link-text">
+<span class="link-head"><strong>note</strong><span class="acct">@graftex8888</span></span>
+<span class="desc">お金についての記事はこちら</span>
+</span>
+<span class="chevron" aria-hidden="true">›</span>
+</a>
+
+<a class="link-btn" href="https://www.threads.com/@graftex8888" target="_blank" rel="noopener">
+<span class="icon threads" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3.5c-4.7 0-8.5 3.8-8.5 8.5s3.8 8.5 8.5 8.5c1.2 0 2.4-.3 3.4-.7"/><path d="M16.8 12.2c-.3-2.3-1.9-3.7-3.9-3.5-1.7.2-2.9 1.5-2.8 3.2.1 1.6 1.3 2.8 2.9 2.8 1.4 0 2.6-.9 3-2.2.3 1.6 1.3 2.6 2.7 2.6 1.7 0 2.9-1.4 2.8-3.4-.1-2.6-2-4.6-4.7-4.7"/></svg>
+</span>
+<span class="link-text">
+<span class="link-head"><strong>Threads</strong><span class="acct">@graftex8888</span></span>
+<span class="desc">お金についての発信をしています</span>
+</span>
+<span class="chevron" aria-hidden="true">›</span>
+</a>
+
+<a class="link-btn" href="https://x.com/graftex8888" target="_blank" rel="noopener">
+<span class="icon x" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3z"/></svg>
+</span>
+<span class="link-text">
+<span class="link-head"><strong>X</strong><span class="acct">@graftex8888</span></span>
+<span class="desc">お金についての発信をしています</span>
+</span>
+<span class="chevron" aria-hidden="true">›</span>
+</a>
+
+<a class="link-btn" href="https://www.instagram.com/graftex8888" target="_blank" rel="noopener">
+<span class="icon instagram" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+</span>
+<span class="link-text">
+<span class="link-head"><strong>Instagram</strong><span class="acct">@graftex8888</span></span>
+<span class="desc">グルメの発信（休止中・気まぐれ発信）</span>
+</span>
+<span class="chevron" aria-hidden="true">›</span>
+</a>
+
+<a class="link-btn" href="https://www.facebook.com/profile.php?id=61596763834503" target="_blank" rel="noopener">
+<span class="icon facebook" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.2 21v-7.2h2.4l.4-2.9h-2.8V9c0-.8.2-1.4 1.4-1.4h1.5V5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.2H8.7v2.9h2.5V21h3z"/></svg>
+</span>
+<span class="link-text">
+<span class="link-head"><strong>Facebookページ</strong><span class="acct">むう｜お金を増やす生活設計</span></span>
+<span class="desc">お金についての発信をしています</span>
+</span>
+<span class="chevron" aria-hidden="true">›</span>
+</a>
+</nav>
+
+<!-- おすすめ記事 -->
+<p class="label">まず読んでほしい記事</p>
+<a class="featured" href="https://note.com/graftex8888/n/n450f7537c509" target="_blank" rel="noopener">
+<div class="featured-top">
+<span class="kicker">noteで公開中</span>
+<span class="price">500円</span>
+</div>
+<div class="featured-body">
+<h2>【給料日に3分】月末の「足りない」を終わらせる、我慢しないお金の仕組み</h2>
+<p>給料日に3分やるだけで、月末の「足りない」をなくす仕組みをまとめました。</p>
+<span class="featured-cta">記事を読む <span aria-hidden="true">→</span></span>
+</div>
+</a>
+
+<footer>
+<span class="name">むう｜お金を増やす生活設計</span><br>
+地味な仕組みで、お金が貯まる過程を発信しています。
+</footer>
+
+</main>
+</body>
+</html>
