@@ -100,17 +100,20 @@ color:var(--ink-2);
 font-size:13.5px;
 letter-spacing:.02em;
 }
-.bio{
+.biobox{
 margin:16px auto 0;
 max-width:460px;
-font-size:14.5px;
-color:var(--ink-2);
-text-align:left;
 background:var(--surface);
 border:1px solid var(--line);
 border-radius:var(--radius);
 padding:16px 18px;
 box-shadow:var(--shadow-sm);
+}
+.bio{
+margin:0;
+font-size:14.5px;
+color:var(--ink-2);
+text-align:left;
 }
 .steps{
 display:flex; align-items:stretch; gap:0;
@@ -149,25 +152,20 @@ color:var(--blue); font-size:24px; font-weight:800; line-height:1;
 padding:0 2px;
 }
 .stats-title{
-max-width:460px;
-margin:18px auto 0;
+margin:16px 0 0;
 font-size:12px; font-weight:800; letter-spacing:.14em;
 color:var(--ink-2);
 text-align:left;
 }
 .stats{
 display:block;
-margin:8px auto 0; max-width:460px;
-background:var(--surface);
-border:1px solid var(--line);
-border-radius:var(--radius);
-box-shadow:var(--shadow-sm);
-padding:6px 16px;
+margin:4px 0 0;
+padding:0;
 list-style:none;
 }
 .stats li{
 display:flex; align-items:center; gap:12px;
-padding:10px 0;
+padding:8px 0;
 text-align:left;
 }
 .stats li + li{border-top:1px solid var(--line)}
@@ -177,7 +175,7 @@ color:var(--ink-2);
 font-size:14px; line-height:1;
 }
 .stats .stat-num{
-font-size:14.5px; font-weight:700; line-height:1.35;
+font-size:14px; font-weight:600; line-height:1.35;
 color:var(--ink);
 white-space:nowrap;
 }
@@ -360,6 +358,7 @@ h1{font-size:26px}
 <span class="step-desc">お金を育てる</span>
 </li>
 </ol>
+<div class="biobox">
 <p class="bio">会社員をしながら資産づくりをしています。<br>節約で土台を作り、積立投資は8年以上継続中。<br>副業は挑戦の過程を発信します。<br>我慢や気合いに頼らない、仕組みでお金が貯まる方法をお伝えします。</p>
 <p class="stats-title">これまでの実績</p>
 <ul class="stats" aria-label="これまでの実績">
@@ -379,6 +378,7 @@ h1{font-size:26px}
 <span class="stat-label">車を手放して削減</span>
 </li>
 </ul>
+</div>
 </section>
 
 <!-- リンク一覧 -->
@@ -423,7 +423,7 @@ h1{font-size:26px}
 </span>
 <span class="link-text">
 <span class="link-head"><strong>Instagram</strong><span class="acct">@graftex8888</span></span>
-<span class="desc">グルメの発信（休止中・気まぐれ発信）</span>
+<span class="desc">お金の話と、節約に役立つ便利グッズを紹介しています</span>
 </span>
 <span class="chevron" aria-hidden="true">›</span>
 </a>
