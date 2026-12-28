@@ -326,6 +326,18 @@ color:var(--ink);
 .desc{display:block; font-size:12.5px; color:var(--ink-2); line-height:1.5; margin-top:2px}
 .chevron{flex:0 0 auto; color:var(--ink-3); font-size:20px; line-height:1}
 
+.invite{background:var(--surface);border:2px dashed #f0a6a6;border-radius:20px;padding:18px;margin-top:12px;box-shadow:var(--shadow-sm)}
+.invite.muse{border-color:#b9c6dc}
+.invite .badge{display:inline-block;background:#bf0000;color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px}
+.invite .badge.yellow{background:var(--accent);color:#10233f}
+.invite h2{margin:10px 0 8px;font-size:17px;line-height:1.5}
+.invite p{margin:8px 0;font-size:13.5px;color:var(--ink-2);line-height:1.65}
+.code-row{display:flex;gap:8px;align-items:stretch;margin:14px 0}
+.code{flex:1;background:#10233f;color:#fff;border-radius:12px;padding:13px;font-size:22px;font-weight:800;letter-spacing:.14em;text-align:center}
+.copy-btn{border:0;border-radius:12px;background:var(--accent);color:#10233f;font-weight:800;padding:0 16px;cursor:pointer;font-size:14px}
+.invite .small{font-size:12px;color:var(--ink-3)}
+.invite .join-link{display:inline-block;margin-top:6px;font-weight:800;color:var(--blue);text-decoration:none}
+
 footer{
 margin-top:36px; text-align:center;
 font-size:12px; color:var(--ink-3); line-height:1.8;
@@ -415,7 +427,7 @@ h1{font-size:26px}
 
 <!-- おすすめ記事 -->
 <p class="label">まず読んでほしい記事</p>
-<a class="featured" style="margin-bottom:12px" href="https://note.com/graftex8888/n/n994484c3172c" target="_blank" rel="noopener">
+<a class="featured" style="margin-top:12px" href="https://note.com/graftex8888/n/n994484c3172c" target="_blank" rel="noopener">
 <div class="featured-top">
 <span class="kicker">noteで公開中</span>
 <span class="price">980円</span>
@@ -426,7 +438,14 @@ h1{font-size:26px}
 <span class="featured-cta">記事を読む <span aria-hidden="true">→</span></span>
 </div>
 </a>
-<a class="featured" href="https://note.com/graftex8888/n/n450f7537c509" target="_blank" rel="noopener">
+<section class="invite" aria-label="メルカリ紹介コード">
+<span class="badge">メルカリを始める人へ</span>
+<h2>新規登録で500円分のポイント</h2>
+<p>登録画面の招待コード欄に入力すると、登録した人と私の両方に500円分のポイントが付きます。登録後は入力できないので、登録前にコピーしてください。</p>
+<div class="code-row"><div class="code" id="mercari-code">EYRMKS</div><button class="copy-btn" type="button" onclick="copyCode('mercari-code',this)">コピー</button></div>
+<p class="small">ポイント付与・期限などの条件は、メルカリ公式の案内をご確認ください。</p>
+</section>
+<a class="featured" style="margin-top:12px" href="https://note.com/graftex8888/n/n450f7537c509" target="_blank" rel="noopener">
 <div class="featured-top">
 <span class="kicker">noteで公開中</span>
 <span class="price">500円</span>
@@ -438,20 +457,11 @@ h1{font-size:26px}
 </div>
 </a>
 
+
+
 <p class="pr-note">※このページには楽天アフィリエイトの広告リンク（PR）が含まれます</p>
 
-<nav class="links" style="margin-top:12px" aria-label="ショップ">
-<a class="link-btn" href="https://room.rakuten.co.jp/room_2b0938721c/items" target="_blank" rel="noopener">
-<span class="icon room" aria-hidden="true">R</span>
-<span class="link-text">
-<span class="link-head"><strong>楽天ROOM</strong><span class="acct">むうのROOM</span></span>
-<span class="desc">日用品やふるさと納税の返礼品を、ジャンル別のコレクションでまとめています</span>
-</span>
-<span class="chevron" aria-hidden="true">›</span>
-</a>
-</nav>
 
-</nav>
 
 
 
@@ -530,6 +540,15 @@ h1{font-size:26px}
 </nav>
 </nav>
 
+
+<section class="invite muse" aria-label="Muse紹介コード">
+<span class="badge yellow">使っている道具</span>
+<h2>私が発信の下書きや整理に使っているMuse</h2>
+<p>始めてみる場合は、招待リンクまたはコードからどうぞ。参加後48時間以内に設定でコードを利用すると、両方に特典が付きます。特典内容は招待画面の表示をご確認ください。</p>
+<div class="code-row"><div class="code" id="muse-code">PG65EX</div><button class="copy-btn" type="button" onclick="copyCode('muse-code',this)">コピー</button></div>
+<a class="join-link" href="https://muse.ai/join" target="_blank" rel="noopener">Museをチェックする →</a>
+</section>
+
 <nav class="links" style="margin-top:12px" aria-label="Threadsフォロー">
 <a class="link-btn" href="https://www.threads.com/@graftex8888" target="_blank" rel="noopener">
 <span class="icon threads" aria-hidden="true">
@@ -549,6 +568,7 @@ h1{font-size:26px}
 </footer>
 
 </main>
+<script>async function copyCode(id,btn){try{await navigator.clipboard.writeText(document.getElementById(id).textContent.trim());btn.textContent='コピー済み';setTimeout(()=>btn.textContent='コピー',1600)}catch(e){btn.textContent='長押しでコピー'}}</script>
 <script data-goatcounter="https://graftex8888.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
